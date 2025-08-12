@@ -1,0 +1,101 @@
+How To Add A New Stock Entry
+
+Overview
+The New Stock Entry screen is where you enter new products into your product database. Also if you subscribe to the Go-Vita Online Products Database you can use this screen to import a product from it. The Edit Stock Item screen is very similar, so the principles that apply to New Stock Entry can be directly applied to the Edit Stock Item.
+
+How to get there
+Click on the Stock Control icon. Then select Stock Maintenance from the drop down list.
+
+Download A New Product From An Online Products Database (only applicable to stores that have a warehouse)
+1.    Click on the New icon.
+ 
+
+2.    As a first choice, you should click on the Import From Web Products Database icon to see if the product can simply be downloaded to your system.
+ 
+
+3.    Type in the Name of the product that you are looking for. Use F4 to search by a different field and F3 to do a string search.
+ 
+
+4.    If the product you want is there, double click on it to import it into the New Products screen. If it isn’t, simply click on the Exit icon. (See below for manual entry of new stock items).
+ 
+
+5.    To select the appropriate Supplier for this product click the Supplier Lookup icon in the top left of the screen.
+ 
+
+6.    Check the details that have been imported and make any changes that you need to suit your store.
+ 
+
+7.    You can ensure that a Product with the same Barcode does not already exist in your system by clicking on the Check product ID icon.
+
+Create A New Product
+Click on the New icon.
+ 
+Click on the Supplier Lookup icon to locate the supplier for the product (top left of the screen).
+ 
+Enter the Barcode in the Product ID field, if you know it (ideally scan the barcode). If the product Does Not have a Barcode, leave it Blank and POSActive will allocate a unique barcode to it.
+ 
+If you did enter a Barcode, ensure that a Product with the same Barcode does not already exist in your system by clicking on the Check product ID icon. If a product Does Exist, you can use that product and barcode if it is the same. If it Isn’t you may choose to Overwrite it with the details for the New Product or Change the Barcode of it, if it has a new one.
+ 
+Enter the Supplier’s Stock Number for the product in the Product SUB ID field.
+ 
+Enter the Size and Packaging (eg. 150 & tabs).
+ 
+Enter the Product Brand. Ensure to be Consistent with the way this has been entered for other products with this brand. Case matters.
+ 
+Be as Descriptive of the product as you can in the Product Description field. Try and include the Brand (or abbreviation of), the Name of the product, any Flavours, etc, and its Size. This is the Name you will use when searching for the product and when you do any reports including the product. Note: The Product Description field is a maximum of 35 characters.
+ 
+The POS Description is the description that appears on your Customers receipts so abbreviate your product description while trying to maintain as much information as you can. Note: The POS Description field is a maximum of 20 characters.
+ 
+In the Cost (w/sale NGST) field input the Wholesale price (without GST) for the product.
+ 
+In the Cost (cat NGST) field put in Your Cost price (without GST). This is the wholesale price less any discount you get from your supplier. If the discount is a %, you can type it in this field and then press the Calculator icon and the system will automatically calculate your cost for you.
+ 
+In the Cost (disc NGST) enter the amount that you expect to pay Next for this product (without GST). Usually it will be the Same as the Cat NGST price unless you expect to get a one off discount next time you order it.
+ 
+In the GST field, enter a value of either 10 or 0 depending if this item has GST on it.
+ 
+The next four pull down menus (Group #, Dissection #, Purpose # and Disc Group) offer four different options for categorizing your products. These can be Setup in the Product Groups, Dissections and Purposes part of the program. If you are using a Product Database, Dissection # and Purpose # may have already been decided and are used with various suggested categories assigned to these. If you prefer, you can Add to or Modify these categories to suit your needs.
+ 
+In the Retail % field, enter the % of the selling price that you will sell this product at on your Super Day(s). For instance, if you give 20% off, you would put 80 in this box. If you don’t discount this product on Super Tuesday, leave it as it is.
+ 
+If you want to allocate this product a Batch number, put it in the Modify Batch field. If you are unsure, refer to the section called Modifier Manager.
+ 
+If you want to give Minimum and Maximum stock on hand values to this item, input these in the Min SOH and Max SOH fields. Note: These levels can be calculated based on sales information, in the Calculate Min & Max SOH Levels section (13th item in the Stock Control drop down list).
+ 
+In the case of creating a normal product, leave the Normal icon selected. For Kits and Services refer to those sections of the manual.
+ 
+The Product Link and Link QTY fields are used when a single unit of a product is linked to a larger group of the same product (for example selling beer in single bottles, 6 packs or cartons of 24)
+ 
+Set the following Options as required:
+ 
+a.     WEB Product – if you have a website connected to your POSActive database, selecting this field will display this product on your website.
+ 
+
+b.    DiscGroup – Selecting this option allows you to change the discount selling quantities for this product globally using the Price Maintenance screen.
+ 
+
+c.     Barcode – Selecting this tells POSActive that the primary identifier for this product is the barcode. This is the case for all products and therefore the default is for this option to always be ticked.
+ 
+
+d.    Auto Costing – Selecting this option allows you to set the retail and price levels for this product globally using the Price Maintenance screen.
+ 
+
+e.    Discount Lock – Selecting this option locks this product from being further discounted at the POS.
+ 
+
+f.      Prescription Product – Select this if you want to sell this product as a prescription product. Doing so means that the product can only be sold to customers that have a prescription customer account. Refer to the section Prescription Products for more details.
+ 
+
+g.    Weighed Product – Select this option if this product is sold by weight and weighed on a set of scales.
+
+The Units in Packaging field is used to handle products where you order a quantity of 1 but you receive a box that contains >1 items. For example, most bars come in boxes of 12. By putting a 12 in the Units in packaging field POSActive will handle this situation ensuring that your stock levels are maintained correctly. What this does is it tells the system that when you actually order 1 of these, you receive 12 and that when you sell them you sell them as a single item, not 12 at a time.
+ 
+Set your Product Pricing. The first price you see is the Retail price. This is based on a mark up on the wholesale price plus GST (if it applies). For example if the Mark Up is 60% then 160 should be in the first Mark up % field.
+ 
+You can then set up to another 9 Price Levels as you require. For the 9 Price Levels, the Mark up % is a % of the Retail price. So if you want to give 10% Discount to your members, you could put a 90 in the Mark Up % field for Price Level 1 and so on. Note: The various price levels are linked to the levels set in the DISSECTION chosen for the product and are maintained in the PRICE MAINTENANCE screens.
+ 
+Mix Match and Buy Get pricing are explained later in this manual.
+ 
+Q Disc (Quantity Discount) pricing can be set in this screen. There are three levels and you set the Quantity then the price EACH (inc GST) for that quantity.
+ 
+The Cat Price (after pl9) refers to the Catalogue Price for the product and is explained later in this manual.
